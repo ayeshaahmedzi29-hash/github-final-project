@@ -1,0 +1,4 @@
+curl -s https://api.github.com/repos/ayeshaahmedzi29-hash/github-final-project | grep -E '"full_name"|"fork"'
+"full_name": "ayeshaahmedzi29-hash/github-final-project",
+  "fork": true,
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
